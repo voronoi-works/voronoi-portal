@@ -1779,6 +1779,39 @@
       "source": "note",
       "publishedAt": "Sat, 28 Nov 2026 20:01:07 +0900",
       "dateBasis": "published"
+    },
+    {
+      "id": "note-ab5b362c73a14354",
+      "date": "2026-11-29",
+      "channel": "note",
+      "kind": "published",
+      "title": "来月からメンシプ開くのを忘れて「トタンの錆」見とる。",
+      "url": "https://note.com/voronoi_works/n/n7bb8cf073e6a",
+      "source": "note",
+      "publishedAt": "Sun, 29 Nov 2026 21:38:11 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-c4498e7859fc8eac",
+      "date": "2026-11-29",
+      "channel": "note",
+      "kind": "published",
+      "title": "リーマン予想「25万ページ」の証明、たぶん天動説と一緒やで。",
+      "url": "https://note.com/voronoi_works/n/na46e8e9051f0",
+      "source": "note",
+      "publishedAt": "Sun, 29 Nov 2026 18:58:30 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-e9b50865ffaf84e4",
+      "date": "2026-11-29",
+      "channel": "note",
+      "kind": "published",
+      "title": "「いい人」になろうとするな。合理的に生きれば勝手に利他的になる。",
+      "url": "https://note.com/voronoi_works/n/n46860b0e8f7a",
+      "source": "note",
+      "publishedAt": "Sun, 29 Nov 2026 20:05:37 +0900",
+      "dateBasis": "published"
     }
   ],
   "observedBuildUrls": [
