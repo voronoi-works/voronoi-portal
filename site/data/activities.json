@@ -1922,6 +1922,72 @@
       "source": "note",
       "publishedAt": "Thu, 03 Dec 2026 20:24:57 +0900",
       "dateBasis": "published"
+    },
+    {
+      "id": "note-cc2c2bd66ae16c5b",
+      "date": "2026-12-04",
+      "channel": "note",
+      "kind": "published",
+      "title": "野良で生き残る人って、どこで飯の種を見つけてるんやろね？",
+      "url": "https://note.com/voronoi_works/n/nd0692256bdbc",
+      "source": "note",
+      "publishedAt": "Fri, 04 Dec 2026 21:06:42 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-ba311d58e2123289",
+      "date": "2026-12-05",
+      "channel": "note",
+      "kind": "published",
+      "title": "【SF短編＋MV】石を避けて歩いていたら、総理大臣になっていた",
+      "url": "https://note.com/voronoi_works/n/n30cc3e20a93d",
+      "source": "note",
+      "publishedAt": "Sat, 05 Dec 2026 07:20:36 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-e761625428e82b2d",
+      "date": "2026-12-05",
+      "channel": "note",
+      "kind": "published",
+      "title": "世の中の役に立つかは、あんまり気にしてないんすよね。",
+      "url": "https://note.com/voronoi_works/n/n9df753612092",
+      "source": "note",
+      "publishedAt": "Sat, 05 Dec 2026 11:38:50 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "passing-hours-04e935c9cda7c2cb",
+      "date": "2026-12-05",
+      "channel": "youtube",
+      "kind": "published",
+      "title": "雨のコインランドリーで、もう1ページ。｜Rainy Laundromat",
+      "url": "https://www.youtube.com/watch?v=e95YSlHqliw",
+      "source": "passing-hours",
+      "publishedAt": "2026-12-05T03:37:23+00:00",
+      "dateBasis": "published"
+    },
+    {
+      "id": "passing-hours-08e1dbca4c3e13b9",
+      "date": "2026-12-05",
+      "channel": "youtube",
+      "kind": "published",
+      "title": "雨のコインランドリーで洗濯を待つ30秒｜Rainy Laundromat",
+      "url": "https://www.youtube.com/watch?v=gar6vgmjG6I",
+      "source": "passing-hours",
+      "publishedAt": "2026-12-05T04:17:31+00:00",
+      "dateBasis": "published"
+    },
+    {
+      "id": "passing-hours-12989f5e0a2f42bc",
+      "date": "2026-12-05",
+      "channel": "youtube",
+      "kind": "published",
+      "title": "【作業用BGM】雨のコインランドリーで過ごす1時間｜読書と作業のための穏やかな12曲",
+      "url": "https://www.youtube.com/watch?v=MqvhkIqA8-A",
+      "source": "passing-hours",
+      "publishedAt": "2026-12-05T03:44:15+00:00",
+      "dateBasis": "published"
     }
   ],
   "observedBuildUrls": [
