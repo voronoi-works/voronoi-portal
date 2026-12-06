@@ -1988,6 +1988,50 @@
       "source": "passing-hours",
       "publishedAt": "2026-12-05T03:44:15+00:00",
       "dateBasis": "published"
+    },
+    {
+      "id": "note-2c2274e0b33bacfb",
+      "date": "2026-12-05",
+      "channel": "note",
+      "kind": "published",
+      "title": "毎日5億トークン溶かす現場が月3,000円縛りならガチで選ぶAIは「これ1本だけ」",
+      "url": "https://note.com/voronoi_works/n/n2ddb85d1ae02",
+      "source": "note",
+      "publishedAt": "Sat, 05 Dec 2026 17:21:36 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-7d437ea1ae0a0de9",
+      "date": "2026-12-05",
+      "channel": "note",
+      "kind": "published",
+      "title": "「AIで作るだけ」の単価が13%下がっとるのに、なぜ「失敗談」に共感が集まるのか。",
+      "url": "https://note.com/voronoi_works/n/naa2ff35a5478",
+      "source": "note",
+      "publishedAt": "Sat, 05 Dec 2026 23:04:10 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-b11d6e42a5f4f505",
+      "date": "2026-12-05",
+      "channel": "note",
+      "kind": "published",
+      "title": "AIと深夜に「エッジランナーズ2」を3日間同時実況したら、BGMの解釈まで深掘りできて最高におもろかった話",
+      "url": "https://note.com/voronoi_works/n/na53b12a1c85a",
+      "source": "note",
+      "publishedAt": "Sat, 05 Dec 2026 19:15:15 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-f4984db4fdfb6d92",
+      "date": "2026-12-06",
+      "channel": "note",
+      "kind": "published",
+      "title": "シュレディンガーの猫を飼い太らせて虎にしてない？",
+      "url": "https://note.com/voronoi_works/n/nc5cb0cf2215d",
+      "source": "note",
+      "publishedAt": "Sun, 06 Dec 2026 12:31:12 +0900",
+      "dateBasis": "published"
     }
   ],
   "observedBuildUrls": [
