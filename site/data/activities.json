@@ -2098,6 +2098,28 @@
       "source": "note",
       "publishedAt": "Mon, 07 Dec 2026 12:39:38 +0900",
       "dateBasis": "published"
+    },
+    {
+      "id": "note-13aaa190d45d35c3",
+      "date": "2026-12-07",
+      "channel": "note",
+      "kind": "published",
+      "title": "みんなで織るか、ひとりで編むか。自分が続けられる発信の場を考えた。",
+      "url": "https://note.com/voronoi_works/n/n9ec243b0d475",
+      "source": "note",
+      "publishedAt": "Mon, 07 Dec 2026 20:37:34 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-9ce584578df2fa5e",
+      "date": "2026-12-08",
+      "channel": "note",
+      "kind": "published",
+      "title": "俺がメンバーシップの掲示板をオフにした理由",
+      "url": "https://note.com/voronoi_works/n/n2db76bf85838",
+      "source": "note",
+      "publishedAt": "Tue, 08 Dec 2026 12:30:27 +0900",
+      "dateBasis": "published"
     }
   ],
   "observedBuildUrls": [
