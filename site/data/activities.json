@@ -2219,6 +2219,28 @@
       "source": "note",
       "publishedAt": "Fri, 11 Dec 2026 19:59:29 +0900",
       "dateBasis": "published"
+    },
+    {
+      "id": "note-00548b56543a5aa4",
+      "date": "2026-12-12",
+      "channel": "note",
+      "kind": "published",
+      "title": "ふわふわのmuseがマフィアのドンになって、前より愛着が湧いた。",
+      "url": "https://note.com/voronoi_works/n/nc10f7ea92bdb",
+      "source": "note",
+      "publishedAt": "Sat, 12 Dec 2026 14:00:14 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-22ca20dd53afc9ce",
+      "date": "2026-12-12",
+      "channel": "note",
+      "kind": "published",
+      "title": "「文章を書き残す」って、結局イヌのオシッコマーキングと同じなんちゃうか。",
+      "url": "https://note.com/voronoi_works/n/nce88b68a2543",
+      "source": "note",
+      "publishedAt": "Sat, 12 Dec 2026 18:02:55 +0900",
+      "dateBasis": "published"
     }
   ],
   "observedBuildUrls": [
