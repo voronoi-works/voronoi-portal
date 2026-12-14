@@ -1,5 +1,6 @@
 """Check publication content and ensure private/development files are not shipped."""
 import json
+from html.parser import HTMLParser
 from pathlib import Path
 import re
 from urllib.parse import unquote, urlsplit
@@ -12,6 +13,22 @@ assert '<meta name="robots" content="noindex' not in page
 assert 'G-40BMVKNFS4' in page and 'G-Q1764JCZBL' not in page
 assert (dist / 'CNAME').read_text().strip() == 'voronoi.works'
 assert (dist / 'privacy.html').is_file()
+
+class DestinationLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = set()
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'a':
+            self.links.add(dict(attrs).get('href'))
+
+destinations = DestinationLinks()
+destinations.feed(page)
+for href in ('https://ghost.voronoi.works/', 'https://build.voronoi.works/',
+             'https://note.com/voronoi_works', 'https://youtu.be/OzaW9Rc9LlE'):
+    assert href in destinations.links, 'Missing static activity link: ' + href
+
 archive = json.loads((root / 'data/activities.json').read_text(encoding='utf-8'))
 latest = max(row['date'] for row in archive['activities'])
 assert latest.replace('-', '.') in page, 'Latest activity date must be visible in generated HTML'

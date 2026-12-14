@@ -1,5 +1,5 @@
 'use client';
-import { useMemo, useState, type CSSProperties } from 'react';
+import { useMemo, useState, type CSSProperties, type ReactNode } from 'react';
 import {
   ArrowRight,
   ArrowUpRight,
@@ -37,6 +37,7 @@ import {
   historyRangeLabel,
   islandAt,
   safeSourceUrl,
+  type AreaDefinition,
   type Activity,
   type ChannelId,
 } from '@/lib/island';
@@ -44,6 +45,40 @@ import { useIslandTools } from '@/lib/use-island-tools';
 import { residentsAt, residents, islandScene } from '@/lib/residents';
 
 const destinations = channels.filter((area) => area.mapMarker !== false);
+
+function AreaLink({ area, className, onOpen, children }: {
+  area: AreaDefinition;
+  className?: string;
+  onOpen: (id: ChannelId) => void;
+  children: ReactNode;
+}) {
+  // The first destination is also available before hydration and in a new tab.
+  const href = safeSourceUrl(area.links?.[0]?.url ?? null);
+  if (!href) {
+    return <button className={className} onClick={() => onOpen(area.id)}>{children}</button>;
+  }
+  return (
+    <a
+      className={className}
+      href={href}
+      aria-haspopup="dialog"
+      onClick={(event) => {
+        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        onOpen(area.id);
+      }}
+      onKeyDown={(event) => {
+        if (event.key === ' ') event.preventDefault();
+      }}
+      onKeyUp={(event) => {
+        if (event.key === ' ') onOpen(area.id);
+      }}
+    >
+      {children}
+    </a>
+  );
+}
+
 function EventRecord({
   event,
   onVisit,
@@ -129,10 +164,10 @@ export default function Island({ publicBuild = false }: { publicBuild?: boolean 
         </button>
         <nav className="header-nav" aria-label="活動の入口">
           {destinations.map((area) => (
-            <button key={area.id} onClick={() => setSelected(area.id)}>
+            <AreaLink key={area.id} area={area} onOpen={setSelected}>
               {area.name}
               <ArrowUpRight size={12} />
-            </button>
+            </AreaLink>
           ))}
         </nav>
         {!publicBuild && <span className="preview-badge">ローカル試作</span>}
@@ -376,10 +411,11 @@ export default function Island({ publicBuild = false }: { publicBuild?: boolean 
             </section>
             <section className="area-directory" aria-label="4つの活動">
               {destinations.map((area) => (
-                <button
+                <AreaLink
                   className="directory-item"
                   key={area.id}
-                  onClick={() => setSelected(area.id)}
+                  area={area}
+                  onOpen={setSelected}
                 >
                   <span className="directory-name">
                     {area.name}
@@ -390,7 +426,7 @@ export default function Island({ publicBuild = false }: { publicBuild?: boolean 
                     {area.availabilityLabel}
                     {!area.planned && <ArrowRight size={14} />}
                   </span>
-                </button>
+                </AreaLink>
               ))}
             </section>
           </TabsContent>

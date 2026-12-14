@@ -109,7 +109,7 @@ a {
   gap: 25px;
   margin-left: auto;
 }
-.header-nav button {
+.header-nav :is(a, button) {
   display: inline-flex;
   align-items: center;
   gap: 5px;
@@ -119,7 +119,7 @@ a {
   border: 0;
   font: 20px/1.4 var(--serif);
 }
-.header-nav button:hover {
+.header-nav :is(a, button):hover {
   color: var(--rust);
 }
 .preview-badge {
