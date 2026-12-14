@@ -2340,6 +2340,17 @@
       "source": "passing-hours",
       "publishedAt": "2026-12-14T10:02:50+00:00",
       "dateBasis": "published"
+    },
+    {
+      "id": "note-fe2b98adb5da9644",
+      "date": "2026-12-14",
+      "channel": "note",
+      "kind": "published",
+      "title": "あの相談、どのAIとしたっけ？Claude/Codex/Antigravityの会話を一枚のカレンダーに【プロンプト付き】",
+      "url": "https://note.com/voronoi_works/n/nef51b2339d54",
+      "source": "note",
+      "publishedAt": "Mon, 14 Dec 2026 22:17:23 +0900",
+      "dateBasis": "published"
     }
   ],
   "observedBuildUrls": [
