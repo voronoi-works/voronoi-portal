@@ -2263,6 +2263,83 @@
       "source": "note",
       "publishedAt": "Sun, 13 Dec 2026 18:26:13 +0900",
       "dateBasis": "published"
+    },
+    {
+      "id": "passing-hours-33e1b73e10e51c98",
+      "date": "2026-12-13",
+      "channel": "youtube",
+      "kind": "published",
+      "title": "【作業用BGM】雪の運河を眺める窓辺の1時間｜読書と作業のための穏やかな12曲",
+      "url": "https://www.youtube.com/watch?v=DtFUhyA9P7M",
+      "source": "passing-hours",
+      "publishedAt": "2026-12-13T11:18:09+00:00",
+      "dateBasis": "published"
+    },
+    {
+      "id": "passing-hours-bab3192c1c5f7942",
+      "date": "2026-12-13",
+      "channel": "youtube",
+      "kind": "published",
+      "title": "雪の運河を泳ぐ二羽と、夕暮れから夜までの1分｜Snow on the Canal",
+      "url": "https://www.youtube.com/watch?v=A4XKDFax7rc",
+      "source": "passing-hours",
+      "publishedAt": "2026-12-13T11:20:04+00:00",
+      "dateBasis": "published"
+    },
+    {
+      "id": "passing-hours-ef7f69704136be10",
+      "date": "2026-12-13",
+      "channel": "youtube",
+      "kind": "published",
+      "title": "雪の運河に街灯がひとつずつともる30秒｜Snow on the Canal",
+      "url": "https://www.youtube.com/watch?v=ymNujCnLVac",
+      "source": "passing-hours",
+      "publishedAt": "2026-12-13T11:19:49+00:00",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-8a603ce3a9bc850f",
+      "date": "2026-12-14",
+      "channel": "note",
+      "kind": "published",
+      "title": "「AIが寝かせてくれない」と書く前に、会話ログを見とけばよかったんです。",
+      "url": "https://note.com/voronoi_works/n/n062ddb49f31a",
+      "source": "note",
+      "publishedAt": "Mon, 14 Dec 2026 17:58:06 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "passing-hours-09b3330904e11de7",
+      "date": "2026-12-14",
+      "channel": "youtube",
+      "kind": "published",
+      "title": "朝のロープウェー駅に小鳥がやってくる1分｜Morning Ropeway",
+      "url": "https://www.youtube.com/watch?v=t_UK_DNa4-k",
+      "source": "passing-hours",
+      "publishedAt": "2026-12-14T10:03:57+00:00",
+      "dateBasis": "published"
+    },
+    {
+      "id": "passing-hours-0fe74bd4823e53fb",
+      "date": "2026-12-14",
+      "channel": "youtube",
+      "kind": "published",
+      "title": "朝霧の谷をゴンドラが渡る30秒｜Morning Ropeway",
+      "url": "https://www.youtube.com/watch?v=uYUMqbR1ZLM",
+      "source": "passing-hours",
+      "publishedAt": "2026-12-14T10:03:57+00:00",
+      "dateBasis": "published"
+    },
+    {
+      "id": "passing-hours-df98636663a47f63",
+      "date": "2026-12-14",
+      "channel": "youtube",
+      "kind": "published",
+      "title": "【作業用BGM】朝のロープウェー駅で過ごす1時間｜読書と作業のための穏やかな12曲",
+      "url": "https://www.youtube.com/watch?v=Mr2moesnL4w",
+      "source": "passing-hours",
+      "publishedAt": "2026-12-14T10:02:50+00:00",
+      "dateBasis": "published"
     }
   ],
   "observedBuildUrls": [
