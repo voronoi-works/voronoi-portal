@@ -2351,6 +2351,28 @@
       "source": "note",
       "publishedAt": "Mon, 14 Dec 2026 22:17:23 +0900",
       "dateBasis": "published"
+    },
+    {
+      "id": "note-86e08e979c57730e",
+      "date": "2026-12-15",
+      "channel": "note",
+      "kind": "published",
+      "title": "ChatGPT、Claude、Gemini。結局どれが最強なんや？",
+      "url": "https://note.com/voronoi_works/n/ncb8f3f875d67",
+      "source": "note",
+      "publishedAt": "Tue, 15 Dec 2026 13:19:20 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-993d17fe58577170",
+      "date": "2026-12-15",
+      "channel": "note",
+      "kind": "published",
+      "title": "「普通のアフィリエイト」は死んだのか？検証します。",
+      "url": "https://note.com/voronoi_works/n/n1051ef7686f0",
+      "source": "note",
+      "publishedAt": "Tue, 15 Dec 2026 20:09:01 +0900",
+      "dateBasis": "published"
     }
   ],
   "observedBuildUrls": [
