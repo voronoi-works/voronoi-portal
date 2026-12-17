@@ -2406,6 +2406,61 @@
       "source": "note",
       "publishedAt": "Wed, 16 Dec 2026 12:13:46 +0900",
       "dateBasis": "published"
+    },
+    {
+      "id": "note-7f8509cb3a9f2ee6",
+      "date": "2026-12-16",
+      "channel": "note",
+      "kind": "published",
+      "title": "「おかしいやろ！」と「おもろいやん！」がつながると人間は爆死する。",
+      "url": "https://note.com/voronoi_works/n/n3abc167291f0",
+      "source": "note",
+      "publishedAt": "Wed, 16 Dec 2026 20:04:00 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-a627a7fec93e04e6",
+      "date": "2026-12-16",
+      "channel": "note",
+      "kind": "published",
+      "title": "エイが斜めに泳ぐので、水槽の向こう側を3Dで作った話",
+      "url": "https://note.com/voronoi_works/n/nb348d421e1f7",
+      "source": "note",
+      "publishedAt": "Wed, 16 Dec 2026 22:31:50 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "passing-hours-84c44eb4cde94f9f",
+      "date": "2026-12-16",
+      "channel": "youtube",
+      "kind": "published",
+      "title": "深夜の水族館、タコはどこまで歩く？｜Midnight Aquarium",
+      "url": "https://www.youtube.com/watch?v=hYjJlgoZnuE",
+      "source": "passing-hours",
+      "publishedAt": "2026-12-16T13:08:31+00:00",
+      "dateBasis": "published"
+    },
+    {
+      "id": "passing-hours-9067377ca42c0796",
+      "date": "2026-12-16",
+      "channel": "youtube",
+      "kind": "published",
+      "title": "深夜の水族館でエイを見上げる30秒｜Midnight Aquarium",
+      "url": "https://www.youtube.com/watch?v=mH_WDZb9e6g",
+      "source": "passing-hours",
+      "publishedAt": "2026-12-16T13:08:12+00:00",
+      "dateBasis": "published"
+    },
+    {
+      "id": "passing-hours-d7cc1db4230bf1b5",
+      "date": "2026-12-16",
+      "channel": "youtube",
+      "kind": "published",
+      "title": "【作業用BGM】深夜の水族館でエイを見上げる1時間｜読書に寄り添うピアノとアンビエント",
+      "url": "https://www.youtube.com/watch?v=l2mJ2HSb5Cs",
+      "source": "passing-hours",
+      "publishedAt": "2026-12-16T13:07:53+00:00",
+      "dateBasis": "published"
     }
   ],
   "observedBuildUrls": [
