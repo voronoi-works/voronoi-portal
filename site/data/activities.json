@@ -2461,6 +2461,28 @@
       "source": "passing-hours",
       "publishedAt": "2026-12-16T13:07:53+00:00",
       "dateBasis": "published"
+    },
+    {
+      "id": "note-09d54db604b4fb3d",
+      "date": "2026-12-17",
+      "channel": "note",
+      "kind": "published",
+      "title": "好きなことがわからん人へ。スマホで5分だけ試してほしいこと。",
+      "url": "https://note.com/voronoi_works/n/n6d0a9e4c5933",
+      "source": "note",
+      "publishedAt": "Thu, 17 Dec 2026 20:20:18 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-71af8a6258dfe9ac",
+      "date": "2026-12-17",
+      "channel": "note",
+      "kind": "published",
+      "title": "俺は毎月、家賃を払ってパンイチになる権利を買っている。",
+      "url": "https://note.com/voronoi_works/n/nda329be93ce8",
+      "source": "note",
+      "publishedAt": "Thu, 17 Dec 2026 13:32:32 +0900",
+      "dateBasis": "published"
     }
   ],
   "observedBuildUrls": [
