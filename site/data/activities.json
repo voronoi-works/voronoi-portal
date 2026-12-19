@@ -2483,6 +2483,39 @@
       "source": "note",
       "publishedAt": "Thu, 17 Dec 2026 13:32:32 +0900",
       "dateBasis": "published"
+    },
+    {
+      "id": "note-9f5e0225d272938f",
+      "date": "2026-12-18",
+      "channel": "note",
+      "kind": "published",
+      "title": "やりたいことがわからん？それ探すとこ違うだけちゃう？",
+      "url": "https://note.com/voronoi_works/n/n75463efcbb8a",
+      "source": "note",
+      "publishedAt": "Fri, 18 Dec 2026 12:56:22 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-b4fef4a598aa5bc2",
+      "date": "2026-12-18",
+      "channel": "note",
+      "kind": "published",
+      "title": "AIに自動金稼ぎロボの世話をさせてたら、飼育小屋が血の海になった。",
+      "url": "https://note.com/voronoi_works/n/n6cf8ad81abec",
+      "source": "note",
+      "publishedAt": "Fri, 18 Dec 2026 20:09:34 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-47075799d511e51c",
+      "date": "2026-12-19",
+      "channel": "note",
+      "kind": "published",
+      "title": "「おもろいか？」を原動力にしろと言い張る理由。",
+      "url": "https://note.com/voronoi_works/n/nda7b66c9f784",
+      "source": "note",
+      "publishedAt": "Sat, 19 Dec 2026 11:15:43 +0900",
+      "dateBasis": "published"
     }
   ],
   "observedBuildUrls": [
