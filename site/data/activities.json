@@ -2560,6 +2560,50 @@
       "source": "note",
       "publishedAt": "Sun, 20 Dec 2026 14:33:15 +0900",
       "dateBasis": "published"
+    },
+    {
+      "id": "note-1f946a721301a157",
+      "date": "2026-12-21",
+      "channel": "note",
+      "kind": "published",
+      "title": "頭の中がうるさいんじゃなくて、常にアイドリング中なだけかもしれん。",
+      "url": "https://note.com/voronoi_works/n/n5c2940459810",
+      "source": "note",
+      "publishedAt": "Mon, 21 Dec 2026 12:29:18 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-d895f08b41514f87",
+      "date": "2026-12-21",
+      "channel": "note",
+      "kind": "published",
+      "title": "【SF短編】こんなナスビで顧客が納得すると思うか？",
+      "url": "https://note.com/voronoi_works/n/n30f96f018b91",
+      "source": "note",
+      "publishedAt": "Mon, 21 Dec 2026 19:51:22 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-5eabb5d3493df32e",
+      "date": "2026-12-22",
+      "channel": "note",
+      "kind": "published",
+      "title": "コンビニタイムアタックのすゝめ",
+      "url": "https://note.com/voronoi_works/n/nfcef61d9b9a5",
+      "source": "note",
+      "publishedAt": "Tue, 22 Dec 2026 12:35:37 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-c7933b7d240540b0",
+      "date": "2026-12-22",
+      "channel": "note",
+      "kind": "published",
+      "title": "俺の「有益さの衣」は光学迷彩かもしれん。",
+      "url": "https://note.com/voronoi_works/n/nbe7ba5b3a28c",
+      "source": "note",
+      "publishedAt": "Tue, 22 Dec 2026 20:21:07 +0900",
+      "dateBasis": "published"
     }
   ],
   "observedBuildUrls": [
