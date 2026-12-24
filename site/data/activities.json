@@ -2604,6 +2604,28 @@
       "source": "note",
       "publishedAt": "Tue, 22 Dec 2026 20:21:07 +0900",
       "dateBasis": "published"
+    },
+    {
+      "id": "note-268f61d3e24b4c47",
+      "date": "2026-12-23",
+      "channel": "note",
+      "kind": "published",
+      "title": "noteのイチゴを食べるのは最初と最後、どっちがええんやろね？",
+      "url": "https://note.com/voronoi_works/n/n99a171fbf326",
+      "source": "note",
+      "publishedAt": "Wed, 23 Dec 2026 20:10:48 +0900",
+      "dateBasis": "published"
+    },
+    {
+      "id": "note-ff8268f58058d13e",
+      "date": "2026-12-24",
+      "channel": "note",
+      "kind": "published",
+      "title": "「書くことがない人」は、「書くことがない」と書けばいい。",
+      "url": "https://note.com/voronoi_works/n/n6fef4a058f54",
+      "source": "note",
+      "publishedAt": "Thu, 24 Dec 2026 12:03:25 +0900",
+      "dateBasis": "published"
     }
   ],
   "observedBuildUrls": [
